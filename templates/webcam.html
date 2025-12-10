@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Violence Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Live Webcam Violence Detection</h1>
+    <div class="container" style="text-align:center;">
+        <img src="{{ url_for('predict_webcam') }}" width="640" height="480" style="border-radius:12px; box-shadow: 0 0 10px rgba(0,0,0,0.3);">
+        <br><br>
+        <a href="/" class="button">Back to Home</a>
+    </div>
+</body>
+</html>

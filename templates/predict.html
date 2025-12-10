@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Prediction Result</h1>
+    <div class="container">
+        {% if error %}
+            <p class="result" style="color:red;">{{ error }}</p>
+        {% else %}
+            <p class="result"><strong>Prediction:</strong> {{ label }}</p>
+            <p class="result"><strong>Violence Score:</strong> {{ violence_score }}</p>
+        {% endif %}
+        <div style="text-align:center;">
+            <a href="/" class="button">Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
